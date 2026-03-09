@@ -1,8 +1,6 @@
 `<mat-checkbox>` provides the same functionality as a native `<input type="checkbox">`
 enhanced with Material Design styling and animations.
 
-<!-- example(checkbox-overview) -->
-
 ### Checkbox label
 
 The checkbox label is provided as the content to the `<mat-checkbox>` element. The label can be
@@ -10,9 +8,11 @@ positioned before or after the checkbox by setting the `labelPosition` property 
 `'after'`.
 
 If you don't want the label to appear next to the checkbox, you can use
-[`aria-label`](https://www.w3.org/TR/wai-aria/states_and_properties#aria-label) or
-[`aria-labelledby`](https://www.w3.org/TR/wai-aria/states_and_properties#aria-labelledby) to
+`[aria-label](https://www.w3.org/TR/wai-aria/states_and_properties#aria-label)` or
+`[aria-labelledby](https://www.w3.org/TR/wai-aria/states_and_properties#aria-labelledby)` to
 specify an appropriate label.
+
+`<mat-checkbox>` adds an extra touch target around the visual box so users can toggle the control by clicking slightly outside the native checkbox. The hit area is driven by checkbox design tokens and can be customized in application styles by overriding the `.mat-mdc-checkbox-touch-target` element.
 
 ### Use with `@angular/forms`
 
@@ -77,6 +77,7 @@ binding these properties, as demonstrated below.
 
 Additionally, `MatCheckbox` now supports the following accessibility properties:
 
-- **`aria-expanded`**: Indicates whether the checkbox controls the visibility of another element. This should be a boolean value (`true` or `false`).
-- **`aria-controls`**: Specifies the ID of the element that the checkbox controls.
-- **`aria-owns`**: Specifies the ID of the element that the checkbox visually owns.
+- `**aria-expanded**`: Indicates whether the checkbox controls the visibility of another element. This should be a boolean value (`true` or `false`).
+- `**aria-controls**`: Specifies the ID of the element that the checkbox controls.
+- `**aria-owns**`: Specifies the ID of the element that the checkbox visually owns.
+
